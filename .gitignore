@@ -1,0 +1,8 @@
+# Ignore build and temporary files
+/bin/
+*.class
+*.log
+*.jar
+*.iml
+*.DS_Store
+/out/
